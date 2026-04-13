@@ -1,0 +1,5 @@
+export const SHIROKI_ID = 'shiroki'
+export { default as StarBackground } from './components/StarBackground.vue'
+export { default as MusicVisualizerVue } from './components/MusicVisualizer/MusicVisualizer.vue'
+export { MusicVisualizer, createMusicVisualizer } from './components/MusicVisualizer/MusicVisualizer'
+export { useGuangbiaoTX } from './components/guangbiaoTX/useGuangbiaoTX'
